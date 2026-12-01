@@ -1,4 +1,4 @@
-"""def add_2_nums(n1, n2):
+def add_2_nums(n1, n2):
     return n1 + n2
 print(add_2_nums(1,3))
 
@@ -49,7 +49,7 @@ def solve_quadratic_eqn(a, b, c):
         (-b - sqrt_discriminant) / (2 * a),
     )
 print(solve_quadratic_eqn(5,4,3))
-"""
+
 def print_list(lst):
     for item in lst:
         print(item)
