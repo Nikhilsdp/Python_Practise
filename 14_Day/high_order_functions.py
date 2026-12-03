@@ -1,4 +1,4 @@
-"""#Function as a Parameter
+#Function as a Parameter
 
 def sum_nums(nums):
     return sum(nums)
@@ -44,7 +44,7 @@ def add_ten():
         return num + ten
     return add
 closure_res = add_ten()
-print(closure_res(10))"""
+print(closure_res(10))
 
 #Python Decorators
 def greetings():
