@@ -195,3 +195,6 @@ countries = [
   'Zambia',
   'Zimbabwe'
 ]
+lst = 'land', 'ia', 'island', 'stan'
+categorise_countires = filter(lambda country: country.lower().endswith(lst), countries)
+print(list(categorise_countires))
