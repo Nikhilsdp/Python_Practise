@@ -216,3 +216,11 @@ def count_countries_by_initial(country_names):
 print(count_countries_by_initial(countries))"""
 
 print(count_countries_by_initial(countries))
+
+def f_10(country_lst):
+    return country_lst[:10]
+print("First 10 countires:",f_10(countries))
+def l_10(country_lst):
+    return country_lst[-10:]
+print("Last 10 countires:",l_10(countries))
+
