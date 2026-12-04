@@ -38,3 +38,4 @@ concatenated_countries = reduce(
 )
 country_names, last_country = concatenated_countries.rsplit(', ', 1)
 print(f'{country_names}, and {last_country} are north European countries')
+

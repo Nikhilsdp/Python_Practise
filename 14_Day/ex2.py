@@ -198,3 +198,21 @@ countries = [
 lst = 'land', 'ia', 'island', 'stan'
 categorise_countires = filter(lambda country: country.lower().endswith(lst), countries)
 print(list(categorise_countires))
+
+
+def count_countries_by_initial(country_names):
+    initials = list(map(lambda country: country[0].upper(), country_names))
+    return {
+        initial: len(list(filter(lambda country_initial: country_initial == initial, initials)))
+        for initial in dict.fromkeys(initials)
+    }
+"""def count_countries_by_initial(country_names):
+    counts = {}
+    for country in country_names:
+        initial = country[0].upper()
+        counts[initial] = counts.get(initial, 0) + 1
+    return counts
+
+print(count_countries_by_initial(countries))"""
+
+print(count_countries_by_initial(countries))
