@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, date, time, timedelta
 now = datetime.now()
 print(now)                      # 2021-07-08 07:34:46.549883
 day = now.day                   # 8
@@ -19,5 +19,49 @@ print("Time:",t)
 
 time_one = now.strftime("%m/%d/%Y, %H:%M:%S" )
 print("Time_one:",time_one)
+time_two = now.strftime("%d/%m/%Y, %I:%M:%S" )
+print("Time_two:",time_two)
 
+print(now.strftime("%a"))
 
+date_string = "05 December 2026"
+
+date_object = datetime.strptime(date_string, "%d %B %Y")
+print(date_object)
+
+d = date(2020, 1, 1)
+print(d)        # 2020-01-01
+print('Current date:', d.today())    # 2019-12-05
+# date object of today's date
+today = date.today()
+print("Current year:", today.year)   # 2019
+print("Current month:", today.month) # 12
+print("Current day:", today.day)
+
+a = time()
+print("a =", a)     # a = 00:00:00
+# time(hour, minute and second)
+b = time(10, 30, 50)
+print("b =", b)     # b = 10:30:50
+# time(hour, minute and second)
+c = time(hour=10, minute=30, second=50)
+print("c =", c)     # c = 10:30:50
+# time(hour, minute, second, microsecond)
+d = time(10, 30, 50, 200555)
+print("d =", d)
+
+today = date(year=2019, month=12, day=5)
+new_year = date(year=2020, month=1, day=1)
+time_left_for_newyear = new_year - today
+# Time left for new year:  27 days, 0:00:00
+print('Time left for new year: ', time_left_for_newyear)  # Time left for new year:  27 days, 0:00:00
+
+t1 = datetime(year = 2019, month = 12, day = 5, hour = 0, minute = 59, second = 0)
+t2 = datetime(year = 2020, month = 1, day = 1, hour = 0, minute = 0, second = 0)
+diff = t2 - t1
+print('Time left for new year:', diff) # Time left for new year: 26 days, 23: 01: 00
+
+t1 = timedelta(weeks=12, days=10, hours=4, seconds=20)
+t2 = timedelta(days=7, hours=3, seconds=30)
+t3 = t1 - t2
+print("t3=", t3)
