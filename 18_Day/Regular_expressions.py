@@ -52,3 +52,21 @@ regex_pattern1 = r'\d+'
 txt4 = 'This regular expression example was made on December 6,  2019 and revised on July 8, 2021'
 print(re.findall(regex_pattern, txt4))
 print(re.findall(regex_pattern1, txt4))
+
+regex_pattern2 = r'[a].'
+regex_pattern3 = r'[a].+'
+txt5 = '''Apple and banana are fruits'''
+matches2 = re.findall(regex_pattern2, txt5)
+print(matches2)
+print( re.findall(regex_pattern3, txt5))
+
+txt6 = '''I am not sure if there is a convention how to write the word e-mail.
+Some people write it as email others may write it as Email or E-mail.'''
+regex_pattern4 = r'[Ee]-?mail'
+print(re.findall(regex_pattern4, txt6))
+
+print(re.findall(r'\d{4}', txt4))
+print(re.findall(r'\d{1,4}', txt4))
+
+print(re.findall(r'^I', txt6))
+print(re.findall(r'[^A-Za-z]+', txt4))
