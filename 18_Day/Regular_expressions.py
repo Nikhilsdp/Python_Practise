@@ -38,3 +38,17 @@ D%o%es thi%s m%ot%iv%a%te %y%o%u to b%e a t%e%a%cher?'''
 print(re.sub('%', '', txt2))
 
 print(re.split('\n', txt1))
+
+re_pattern = r'apple'
+txt3 = 'Apple and banana are fruits. An old cliche says an apple a day a doctor way has been replaced by a banana a day keeps the doctor far far away. '
+
+matches_p = re.findall(re_pattern, txt3, re.I)
+print(matches_p)
+
+print(re.findall('[Aa]pple|[Bb]anana', txt3))
+
+regex_pattern = r'\d'
+regex_pattern1 = r'\d+'
+txt4 = 'This regular expression example was made on December 6,  2019 and revised on July 8, 2021'
+print(re.findall(regex_pattern, txt4))
+print(re.findall(regex_pattern1, txt4))
