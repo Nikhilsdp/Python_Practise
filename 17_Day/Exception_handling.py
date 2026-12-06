@@ -75,3 +75,23 @@ lst_one = [1,2,3]
 lst_two = [4,5,6,7]
 lst = [0, *lst_one, *lst_two]
 print(lst)
+
+#Enumerate
+for index, item in enumerate([20,30,40]):
+    print(index,item)
+
+
+for index, i in enumerate(countries):
+    if i == 'Finland':
+        print(f"{i} is found at index {index}")
+
+#Zip
+fruits = ['banana', 'orange', 'mango', 'lemon', 'lime']                    
+vegetables = ['Tomato', 'Potato', 'Cabbage','Onion', 'Carrot']
+
+fruits_vegs = []
+
+for f, v in zip(fruits, vegetables):
+    fruits_vegs.append({'fruit':f, 'veg':v})
+print(fruits_vegs)
+
